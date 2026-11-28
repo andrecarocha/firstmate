@@ -1,0 +1,30 @@
+### omp v19.2.1 preset=minimal, idle composer (live tmux pane, 160x40)
+❯
+  ·  …fa/01M8FT5SXKYCGT67EZA5GYEXHR ·  detached                                                                                                   4.2%/1M 󰁨
+-- BASE (326ba38)
+  tmux fm_tmux_composer_state: empty
+  cursorless classify (herdr/zellij path): pending
+-- HEAD (867afe1)
+  tmux fm_tmux_composer_state: empty
+  cursorless classify (herdr/zellij path): empty
+
+### omp v19.2.1 preset=compact, idle composer (live tmux pane, 160x40)
+❯
+  ·  Opus 5.5 ·  detached                                                                                                                         4.2%/1M 󰁨
+-- BASE (326ba38)
+  tmux fm_tmux_composer_state: empty
+  cursorless classify (herdr/zellij path): pending
+-- HEAD (867afe1)
+  tmux fm_tmux_composer_state: empty
+  cursorless classify (herdr/zellij path): empty
+
+### omp v19.2.1 preset=custom, idle composer (live tmux pane, 160x40)
+❯ ship it · usage 7%/1M
+  Opus 5.5 ·  16d216c7aefa/01M8FT5SXKYCGT67EZA5GYEXHR                                                                                              4.2%/1M 󰁨
+-- BASE (326ba38)
+  tmux fm_tmux_composer_state: pending
+  cursorless classify (herdr/zellij path): pending
+-- HEAD (867afe1)
+  tmux fm_tmux_composer_state: pending
+  cursorless classify (herdr/zellij path): pending
+

@@ -1,0 +1,6 @@
+### omp compact preset, wrapped draft whose continuation row is 'deploy · eta 50%/3m'
+❯ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  deploy · eta 50%/3m
+  ·  Opus 5.5 ·  detached                                                                                                                         4.2%/1M 󰁨
+  tmux fm_tmux_composer_state: pending
+  cursorless classify (herdr/zellij path): pending
