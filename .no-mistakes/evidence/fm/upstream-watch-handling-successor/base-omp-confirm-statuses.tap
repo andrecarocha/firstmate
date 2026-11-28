@@ -1,0 +1,12 @@
+not ok - omp watch confirmation status 3: file://{run-worktree}/[eval1]:5
+const failed=sent[0].m.includes("watcher: FAILED"); if(process.env.EXPECT_SUPERSEDED === "1" ? failed : !failed) throw new Error(`wrong confirmation result: ${sent[0].m}`);
+                                                                                                                       ^
+
+Error: wrong confirmation result: ⁣FIRSTMATE_OP: v1 watcher: FIRSTMATE WATCHER WAKE: signal: confirmation-status
+
+watcher: FAILED - handling delivery confirmation was rejected (status=3 generation=gen-1866630 watcherPid=1866630)
+
+Run bin/fm-wake-drain.sh first and handle the queued wake. Watcher continuity is extension-owned.
+    at file://{run-worktree}/[eval1]:5:120
+
+Node.js v26.12.0: expected exit 0, got 1
