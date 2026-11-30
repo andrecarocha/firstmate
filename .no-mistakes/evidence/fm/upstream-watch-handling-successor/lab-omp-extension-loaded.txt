@@ -1,0 +1,9 @@
+                                                                 Tip: With default keybindings, Ctrl+D deletes the character under the
+                                                                 cursor instead of quitting your draft — see /hotkeys for your exit key
+Ponytail loaded: full
+Connected to MCP servers: browse, wispr-flow.
+❯
+ 󰵗 ·  · 󰪡 Opus 5.5 ·  16d216c7aefa/01M8PPW41BHYB36223NVTF7AVK ·  detached ·  4.0%/1M 󰁨
+--- state:
+sha256:fe363f87f8b985bb1ecc89d6b1e7c39725c1e73ec728367cd73a6026df2c9204
+3287017

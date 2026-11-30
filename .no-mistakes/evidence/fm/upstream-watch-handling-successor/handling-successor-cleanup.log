@@ -1,0 +1,4 @@
+1..1
+ok - handling successor cleanup preserves recovery episode and resurfaces new work
+FM_TEST_COMPLETE
+exit=0
