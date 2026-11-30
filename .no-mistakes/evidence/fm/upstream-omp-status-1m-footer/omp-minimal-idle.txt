@@ -1,0 +1,12 @@
+### omp omp/19.4.0 statusLine.preset=minimal — idle pane capture (tmux capture-pane -p, rows ending at footer)
+❯
+  ·  …fa/01M8PPXBYDCMDEG09N1BYM8Z7Y ·  detached                                                                                                                                           4.0%/1M 󰁨
+
+
+
+
+
+
+
+head 5600e3bb fm_tmux_composer_state: empty
+base d03dcbc1 fm_tmux_composer_state: empty

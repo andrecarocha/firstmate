@@ -1,0 +1,26 @@
+omp omp/19.4.0, isolated tmux socket, statusLine preset via 'omp --config <overlay>'; classifier = fm_composer_classify_screen with herdr cursorless caps (styled=1 cursor=0 identity=1) on the live ANSI capture
+
+### IDLE minimal
+Connected to MCP servers: browse, wispr-flow.
+❯
+  ·  …fa/01M8PPXBYDCMDEG09N1BYM8Z7Y ·  detached                                                                                                                                           4.0%/1M 󰁨
+head 5600e3bb: empty   base d03dcbc1: pending
+
+### IDLE compact
+Connected to MCP servers: browse, wispr-flow.
+❯
+  · 󰪡 Opus 5.5 ·  detached                                                                                                                                                                 4.0%/1M 󰁨
+head 5600e3bb: empty   base d03dcbc1: pending
+
+### TYPED DRAFT compact
+Connected to MCP servers: browse, wispr-flow.
+❯ ship its
+  · 󰪡 Opus 5.5 ·  detached                                                                                                                                                                 4.0%/1M 󰁨
+head 5600e3bb: pending
+
+### TYPED DRAFT minimal
+❯ please document the release notes now
+  usage · 7%/1M
+  ·  …YDCMDEG09N1BYM8Z7Y ·  detached
+head 5600e3bb: pending
+extracted draft (minimal, wrapped %/1M row): please document the release notes now usage · 7%/1M
