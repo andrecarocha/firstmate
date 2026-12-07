@@ -1,0 +1,54 @@
+## S1 incident replay: --body-file
+note=1796608825-J08n3E
+$ fm-inbox.sh reply 1796608825-J08n3E --body-file /tmp/fm-lab.SzuqmF/reply.txt
+fm-inbox: reply has no option '--body-file': pass the body as <text>... or as '-' to read stdin (use '--' before a body that starts with '-')
+[exit 1]
+ls: cannot access '/tmp/fm-lab.SzuqmF/state/inbox/.replies/': No such file or directory
+## S2 short flag
+$ fm-inbox.sh reply 1796608825-J08n3E -F /tmp/fm-lab.SzuqmF/reply.txt
+fm-inbox: reply has no option '-F': pass the body as <text>... or as '-' to read stdin (use '--' before a body that starts with '-')
+[exit 1]
+$ fm-inbox.sh reply --json 1796608825-J08n3E -b text
+fm-inbox: reply has no option '-b': pass the body as <text>... or as '-' to read stdin (use '--' before a body that starts with '-')
+[exit 1]
+ls: cannot access '/tmp/fm-lab.SzuqmF/state/inbox/.replies/': No such file or directory
+## S3 plain text reply
+$ fm-inbox.sh reply 1796608825-J08n3E plain answer here
+replied 1796608825-J08n3E
+[exit 0]
+id=1796608825-J08n3E
+at=2026-12-07T02:00:26Z
+seq=1
+--
+plain answer here
+## S4 stdin reply (the correct way to send a file)
+$ fm-inbox.sh reply 1796608826-WvhWVW - < reply.txt
+replied 1796608826-WvhWVW
+[exit 0]
+id=1796608826-WvhWVW
+at=2026-12-07T02:00:27Z
+seq=2
+--
+answer text
+## S5 -- escape for dash body
+$ fm-inbox.sh reply --json 1796608827-SPBiT2 -- -5 is the answer
+{"schema":"fm-inbox-reply.v1","outcome":"created","id":"1796608827-SPBiT2","path":"/tmp/fm-lab.SzuqmF/state/inbox/.replies/1796608827-SPBiT2"}
+[exit 0]
+id=1796608827-SPBiT2
+at=2026-12-07T02:00:28Z
+seq=3
+--
+-5 is the answer
+## S6 edge: bare -- with no body, and - with extra args
+$ fm-inbox.sh reply 1796608828-hCY496 --
+fm-inbox: usage: fm-inbox.sh reply [--json] <id> -- <text>...
+[exit 1]
+$ fm-inbox.sh reply 1796608828-hCY496 - extra
+fm-inbox: usage: fm-inbox.sh reply [--json] <id> -
+[exit 1]
+1796608825-J08n3E
+1796608826-WvhWVW
+1796608827-SPBiT2
+## S7 receipts view shows real answers only
+{"schema":"fm-inbox-receipts.v1","home":"tmp/fm-lab.SzuqmF","generated":"2026-12-07T02:00:29Z","pending":[{"id":"1796608828-hCY496","at":"2026-12-07T02:00:28Z","source":"text","request_id":null,"body":"question D","acknowledged":false,"announced":true,"reply":null},{"id":"1796608827-SPBiT2","at":"2026-12-07T02:00:27Z","source":"text","request_id":null,"body":"question C","acknowledged":false,"announced":true,"reply":{"id":"1796608827-SPBiT2","at":"2026-12-07T02:00:28Z","body":"-5 is the answer","cursor":"000000000003"}},{"id":"1796608826-WvhWVW","at":"2026-12-07T02:00:26Z","source":"text","request_id":null,"body":"question B","acknowledged":false,"announced":true,"reply":{"id":"1796608826-WvhWVW","at":"2026-12-07T02:00:27Z","body":"answer text","cursor":"000000000002"}},{"id":"1796608825-J08n3E","at":"2026-12-07T02:00:25Z","source":"text","request_id":null,"body":"question A","acknowledged":false,"announced":true,"reply":{"id":"1796608825-J08n3E","at":"2026-12-07T02:00:26Z","body":"plain answer here","cursor":"000000000001"}}],"handled":[],"replies":[{"id":"1796608825-J08n3E","at":"2026-12-07T02:00:26Z","body":"plain answer here","cursor":"000000000001"},{"id":"1796608826-WvhWVW","at":"2026-12-07T02:00:27Z","body":"answer text","cursor":"000000000002"},{"id":"1796608827-SPBiT2","at":"2026-12-07T02:00:28Z","body":"-5 is the answer","cursor":"000000000003"}],"reply_cursor":"000000000003","omitted":[]}
+[exit 0]
