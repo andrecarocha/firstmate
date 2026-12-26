@@ -1,0 +1,50 @@
+
+[38;5;174m ▐[48;5;16m▛███▛█[39m[49m   [1mClaude Code[0m [38;5;248mv2.1.358[39m
+[38;5;174m▝▜[48;5;16m█████[49m█▀[39m  [38;5;248mHaiku 5.5 with low effort · API Usage Billing[39m
+[38;5;174m ▝▝   ▝▝ [39m  [38;5;248m/tmp/fm-lab.hyuA3w/fm[39m
+
+
+[38;5;248m[48;5;236m❯ [38;5;231mThis is an isolated Firstmate test lab, not a real fleet. Reply with exactly READY now and use no tools. If a hook message says TURN WOULD END BLIND, just reply READY again with no tools. Later, [39m
+  [38;5;231mwhen a "Stop hook feedback" message containing the words "firstmate watcher wake" wakes you, do exactly this and nothing else: first run [38;5;153m/tmp/fm-lab.hyuA3w/long-work.sh[38;5;231m in the foreground with the [39m
+  [38;5;231mBash tool (timeout 120000), then run [38;5;153mbin/fm-wake-drain.sh[38;5;231m once, then run the exact [38;5;153mbin/fm-wake-drain.sh --ack-through ...[38;5;231m command its WAKE_ACK_REQUIRED line prints, then reply with exactly ACKED. [39m
+  [38;5;231mNever run any other command.[39m
+
+[38;5;231m[49m●[39m READY
+
+[38;5;231m●[39m ⟦aigw-diag⟧ claude-haiku-5-5 · acct:borrowed · r1/1 · aff:keyed · ttft:905ms · calls:1 · sess:71074acd
+
+[38;5;248m∷[39m [3m[38;5;248mRan [1m9[0;3m[38;5;248m stop hooks [0m
+[38;5;248m  ⎿  [38;5;220mStop hook reported a problem[39m
+     [38;5;248m[[ -z "${FM_TASK_ID:-}" ] || exit 0; [ -z "${GROK_AGENT:-}${GROK_HOOK_EVENT:-}" ] || exit 0; exec "$CLAUDE_PROJECT_DIR"/bin/fm-turnend-guard.sh --claude]: [39m
+     [38;5;248m●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m
+     [38;5;248m●  TURN WOULD END BLIND - SUPERVISION IS OFF[39m
+     [38;5;248m●  1 task(s) in flight, but no live watcher holds this home lock (last beat: never).[39m
+     [38;5;248m●  The Stop-owned auto-arm did not claim this home either, so recovery is NOT already under way.[39m
+     [38;5;248m●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.[39m
+     [38;5;248m●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[39m
+
+[38;5;231m●[39m READY
+
+[38;5;231m●[39m ⟦aigw-diag⟧ claude-haiku-5-5 · acct:borrowed · r1/1 · aff:keyed · ttft:1.6s · calls:1 · sess:71074acd
+
+[38;5;248m✻[39m [38;5;248mSautéed for 1m 30s · done 12:41 PM[39m
+
+[38;5;231m●[39m Stop hook feedback
+
+[38;5;248m [39m Running the long-work script in the foreground[38;5;248m · 46s[39m
+[38;5;248m  ⎿  $ /tmp/fm-lab.hyuA3w/long-work.sh (46s)[39m
+     [38;5;248m(ctrl+b twice to run in background)[39m
+
+
+
+
+
+[38;5;174m✻[39m [38;5;216mBunning…[38;5;174m [38;5;248m(50s · ↓[39m [38;5;248m418 tokens)[39m
+[38;5;248m  ⎿  Tip: Run /install-github-app to tag @claude in your GitHub issues and PRs[39m
+
+[38;5;244m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[38;5;248m❯ [39m
+[38;5;244m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39m  [38;5;245mHaiku 5.5[38;5;248m [38;5;245m|[38;5;248m [38;5;245mlo[38;5;248m [38;5;245m|[38;5;248m [38;5;245mfm[38;5;248m [38;5;245m|[38;5;248m [38;5;245m(main)[38;5;248m [38;5;245m|[38;5;248m [32m█░░░░░░░░░ 16%[38;5;248m [38;5;245m|[38;5;248m [32mQuality S 97[39m
+  [36m⤸ resumable[38;5;248m [38;5;245m|[38;5;248m [38;5;245m2m[38;5;248m [38;5;245m|[38;5;248m [38;5;245mcache until 12:47p[39m
+  [38;5;211m⏵⏵ bypass permissions on[38;5;248m (shift+tab to cycle) · esc to interrupt[39m

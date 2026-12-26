@@ -1,0 +1,58 @@
+[12:40:02] scenario=base-midturn-no-fm-home host=base flag=midturn session=no-fm-home  2.1.358 (Claude Code)
+[12:40:12] claude pid 1952553; FM_HOME in its environment: <unset>
+[12:41:58] primary idle; host 2142793 parked on watcher 2153776
+[12:41:58] main-only event appended
+[12:42:14] primary was woken and its long turn is running
+[12:42:14] Stop hook feedback delivered to Claude:
+    signal: /tmp/fm-lab.ofMPN6/fm/state/demo.status
+    supervision-host: the mid-turn sweep successor could not be verified
+[12:42:14] host log:
+    1798288898	start	gen=host-2142793-1798288894	primary=claude
+    1798288921	pass-through	attended	main-only	signal: /tmp/fm-lab.ofMPN6/fm/state/demo.status
+registered: state/probe.check.sh
+[12:42:14] mid-turn: watcher=none alive=no detached owner=none alive=no
+[12:42:19]   watcher= alive=no queued check results=0
+[12:42:24]   watcher= alive=no queued check results=0
+[12:42:29]   watcher= alive=no queued check results=0
+[12:42:34]   watcher= alive=no queued check results=0
+[12:42:39]   watcher= alive=no queued check results=0
+[12:42:44]   watcher= alive=no queued check results=0
+[12:42:49]   watcher= alive=no queued check results=0
+[12:42:54]   watcher= alive=no queued check results=0
+[12:42:59]   watcher= alive=no queued check results=0
+[12:42:59] PASS: fixture: the close took the main-only path with no engine turn
+[12:43:00] PASS: main's long turn is still running (no check result delivered mid-turn)
+[12:43:00] PASS: base reproduces the reported bug: failure line shown
+[12:43:00] PASS: base reproduces the reported bug: no detached owner, checks do not repeat
+[12:43:00] long command released
+[12:43:00] final host log:
+    1798288898	start	gen=host-2142793-1798288894	primary=claude
+    1798288921	pass-through	attended	main-only	signal: /tmp/fm-lab.ofMPN6/fm/state/demo.status
+[12:43:00] screen:
+    ● ⟦aigw-diag⟧ claude-haiku-5-5 · acct:borrowed · r1/1 · aff:keyed · ttft:1.6s · calls:1 · sess:7bf1974c
+    ∷ Ran 9 stop hooks
+      ⎿  Stop hook reported a problem
+         [[ -z "${FM_TASK_ID:-}" ] || exit 0; [ -z "${GROK_AGENT:-}${GROK_HOOK_EVENT:-}" ] || exit 0; exec "$CLAUDE_PROJECT_DIR"/bin/fm-turnend-guard.sh --claude]:
+         ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         ●  TURN WOULD END BLIND - SUPERVISION IS OFF
+         ●  1 task(s) in flight, but no live watcher holds this home lock (last beat: never).
+         ●  The Stop-owned auto-arm did not claim this home either, so recovery is NOT already under way.
+         ●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+         ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    ● READY
+    ● ⟦aigw-diag⟧ claude-haiku-5-5 · acct:borrowed · r1/1 · aff:keyed · ttft:783ms · calls:1 · sess:7bf1974c
+    ✻ Brewed for 1m 32s · done 12:41 PM
+    ● Stop hook feedback
+      Running the lab long-work script in the foreground · 46s
+      ⎿  $ /tmp/fm-lab.ofMPN6/long-work.sh (46s)
+         (ctrl+b twice to run in background)
+    ✶ Working… (53s · ↓ 365 tokens)
+      ⎿  Tip: Use /permissions to pre-approve and pre-deny bash, edit, and MCP tools
+    ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    ❯ 
+    ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      Haiku 5.5 | lo | fm | (main) | █░░░░░░░░░ 16% | Quality S 97
+      ⤸ resumable | 2m | cache until 12:47p
+      ⏵⏵ bypass permissions on (shift+tab to cycle) · esc to interrupt
+[12:43:00] RESULT rc=0
+[12:43:04] teardown: lab processes left: 0

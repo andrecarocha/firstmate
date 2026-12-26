@@ -1,0 +1,13 @@
+== fixed host
+1..5
+ok - host+hook: with the mid-turn sweep flag (no-fm-home) a long turn after a pass-through keeps checks running and the next park takes over one cycle
+ok - host+hook: with the mid-turn sweep flag (on) a long turn after a pass-through keeps checks running and the next park takes over one cycle
+ok - host+hook: without the mid-turn sweep flag a long turn after a pass-through keeps the one-shot successor
+ok - host+hook: with the mid-turn sweep flag (on) a long turn after a at-turn keeps checks running and the next park takes over one cycle
+ok - host+hook: opting the home out of the host mid-turn stops the mid-turn sweep owner
+FM_TEST_COMPLETE
+exit=0
+== base host, new test
+1..1
+not ok - midturn no-fm-home pass-through: the pass-through left no successor watcher
+exit=1

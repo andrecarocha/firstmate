@@ -1,0 +1,65 @@
+[12:40:03] scenario=fixed-midturn-with-fm-home host=fixed flag=midturn session=fm-home  2.1.358 (Claude Code)
+[12:40:12] claude pid 1953115; FM_HOME in its environment: FM_HOME=/tmp/fm-lab.OeBx0j/fm
+[12:41:58] primary idle; host 2142707 parked on watcher 2155108
+[12:41:58] main-only event appended
+[12:42:18] primary was woken and its long turn is running
+[12:42:18] Stop hook feedback delivered to Claude:
+    signal: /tmp/fm-lab.OeBx0j/fm/state/demo.status
+[12:42:18] host log:
+    1798288899	start	gen=host-2142707-1798288894	primary=claude
+    1798288922	pass-through	attended	main-only	signal: /tmp/fm-lab.OeBx0j/fm/state/demo.status
+    1798288929	pass-through	midturn-sweep
+registered: state/probe.check.sh
+[12:42:19] mid-turn: watcher=2226493 alive=yes detached owner=2218899 alive=yes
+[12:42:19] owner command: bash /tmp/fm-lab.OeBx0j/fm/bin/fm-supervision-handoff.sh --sweep 2154500  | FM_HOME=/tmp/fm-lab.OeBx0j/fm
+[12:42:24]   watcher=2261864 alive=yes queued check results=1
+[12:42:29]   watcher=2273722 alive=yes queued check results=2
+[12:42:34]   watcher=2284946 alive=yes queued check results=3
+[12:42:39]   watcher=2294249 alive=yes queued check results=4
+[12:42:44]   watcher=2303452 alive=yes queued check results=5
+[12:42:49]   watcher=2314871 alive=yes queued check results=6
+[12:42:54]   watcher=2324287 alive=yes queued check results=7
+[12:42:59]   watcher=2335760 alive=yes queued check results=8
+[12:43:04]   watcher=2348785 alive=yes queued check results=9
+[12:43:05] PASS: fixture: the close took the main-only path with no engine turn
+[12:43:05] PASS: main's long turn is still running (no check result delivered mid-turn)
+[12:43:05] PASS: no 'could not be verified' line delivered
+[12:43:05] PASS: detached owner alive and pinned to the lab home
+[12:43:05] PASS: check kept its cadence mid-turn (>=3 results queued, got 9)
+[12:43:05] long command released
+[12:43:36] after the turn end: host=2414383 watcher=2428825 arms (pid ppid): 2423879 2414383 owner=
+[12:43:36] PASS: next park owns one live cycle and the detached owner is gone
+[12:43:36] final host log:
+    1798288899	start	gen=host-2142707-1798288894	primary=claude
+    1798288922	pass-through	attended	main-only	signal: /tmp/fm-lab.OeBx0j/fm/state/demo.status
+    1798288929	pass-through	midturn-sweep
+    1798289012	start	gen=host-2414383-1798289009	primary=claude
+    1798289012	take-over	arm=2348441
+[12:43:36] screen:
+    ● READY
+    ● ⟦aigw-diag⟧ claude-haiku-5-5 · acct:borrowed · r1/1 · aff:keyed · ttft:858ms · calls:1 · sess:6badb926
+    ∷ Ran 9 stop hooks
+      ⎿  Stop hook reported a problem
+         [[ -z "${FM_TASK_ID:-}" ] || exit 0; [ -z "${GROK_AGENT:-}${GROK_HOOK_EVENT:-}" ] || exit 0; exec "$CLAUDE_PROJECT_DIR"/bin/fm-turnend-guard.sh --claude]:
+         ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         ●  TURN WOULD END BLIND - SUPERVISION IS OFF
+         ●  1 task(s) in flight, but no live watcher holds this home lock (last beat: never).
+         ●  The Stop-owned auto-arm did not claim this home either, so recovery is NOT already under way.
+         ●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+         ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    ● READY
+    ● ⟦aigw-diag⟧ claude-haiku-5-5 · acct:borrowed · r1/1 · aff:keyed · ttft:1.2s · calls:1 · sess:6badb926
+    ✻ Sautéed for 1m 32s · done 12:41 PM
+    ● Stop hook feedback
+      Ran 3 shell commands
+    ● ACKED
+    ● ⟦aigw-diag⟧ claude-haiku-5-5 · acct:borrowed · r1/1 · aff:keyed · ttft:813ms · calls:4 · sess:6badb926
+    ✻ Worked for 1m 15s · done 12:43 PM
+    ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    ❯ 
+    ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+      Haiku 5.5 | lo | fm | (main) | █░░░░░░░░░ 16% | Quality S 97
+      ⤸ resumable | 3m | cache until 12:48p
+      ⏵⏵ bypass permissions on (shift+tab to cycle)
+[12:43:36] RESULT rc=0
+[12:43:39] teardown: lab processes left: 0
